@@ -1,0 +1,99 @@
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("car.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      z-index:1;
+      background-color: rgb(68,67,67,0.4);
+      position: fixed;
+      top:0;
+      right:0;
+      left:0;
+      }
+
+
+    .logo {
+      font-size: 36px;
+
+    }
+
+    .links a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+
+    .links a:hover {
+      color: #ccc;
+    }
+
+    .links button {
+      background-color: #00c2ff;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 10px;
+      color: white;
+      font-size: 16px;
+    }
+
+    .links button:hover {
+      background-color: #1d7c99;
+    }
+
+    .main {
+      align-items: center;
+      margin-top: 150px;
+      margin-left: 200px;
+    }
+
+    .main h1 {
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .main p {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .main button {
+      background-color: #00c2ff;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 10px;
+      color: white;
+      font-size: 16px;
+    }
+
+    .main button:hover {
+      background-color: #1d7c99;
+    }
+
+    footer {
+      background-color: #65516F;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      color: white;
+      margin-top: 333px;
+    }
+
+    footer div {
+      text-align: center;
+    }
+
+    footer h4 {
+      color: #00c2ff;
+    }
